@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark" data-palette="navy" data-photo="pro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rizki Muliono, S.Kom, M.Kom — Dosen Teknik Informatika</title>
+  <meta name="description" content="Profil Rizki Muliono, S.Kom, M.Kom — Dosen Teknik Informatika Universitas Medan Area. Programmer Web & Mobile, implementasi Machine Learning dan Komputasi.">
+  <meta property="og:title" content="Rizki Muliono, S.Kom, M.Kom">
+  <meta property="og:description" content="Dosen Teknik Informatika, Universitas Medan Area — Web & Mobile, Machine Learning, Computing.">
+  <meta property="og:image" content="assets/img/profile-formal.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1220'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23c9a54c'%3ERM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader" class="loader">
+    <div class="loader-mark">RM</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <div id="draftBanner" class="draft-banner" hidden>
+    <i class="fa-solid fa-eye"></i>
+    <span data-i18n="draft_banner">Mode pratinjau: menampilkan draf dari halaman admin (belum dipublikasikan).</span>
+    <a href="index.html" data-i18n="draft_exit">Lihat versi publik</a>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand"><span class="brand-mark" data-bind="initials">RM</span><span class="brand-name" data-bind="name">Rizki Muliono</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" data-i18n="nav_about">Tentang</a>
+        <a href="#expertise" data-i18n="nav_expertise">Keahlian</a>
+        <a href="#journey" data-i18n="nav_journey">Perjalanan</a>
+        <a href="#projects" data-i18n="nav_projects">Portofolio</a>
+        <a href="#publications" data-i18n="nav_publications">Publikasi</a>
+        <a href="#contact" data-i18n="nav_contact">Kontak</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="id" class="active">ID</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Theme"><i class="fa-solid fa-moon"></i></button>
+        <button type="button" class="icon-btn menu-btn" id="menuToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg"><div class="grid-lines"></div><div class="glow g1"></div><div class="glow g2"></div></div>
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow mono"><span class="dot"></span><span data-bind-lang="title">Dosen Teknik Informatika</span> · <span data-bind="affiliation">Universitas Medan Area</span></p>
+          <h1 class="hero-name" data-bind="full_title">Rizki Muliono, S.Kom, M.Kom</h1>
+          <p class="hero-role mono"><span class="prompt">&gt;</span> <span id="typed"></span><span class="caret">_</span></p>
+          <p class="hero-tagline" data-bind-lang="tagline"></p>
+          <div class="hero-cta">
+            <a href="#publications" class="btn btn-primary"><i class="fa-solid fa-book-open"></i> <span data-i18n="cta_pubs">Lihat Publikasi</span></a>
+            <a href="#contact" class="btn btn-ghost"><i class="fa-regular fa-paper-plane"></i> <span data-i18n="cta_contact">Hubungi Saya</span></a>
+            <a href="#" class="btn btn-ghost" id="cvBtn" hidden><i class="fa-solid fa-file-arrow-down"></i> CV</a>
+          </div>
+          <div class="hero-socials" id="heroSocials"></div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="portrait">
+            <div class="portrait-ring"></div>
+            <div class="portrait-disc photo-bg"></div>
+            <img id="heroPhoto" src="assets/img/styles/pro-formal.webp" alt="Rizki Muliono">
+            <div class="float-card code-card mono">
+              <div class="cc-dots"><i></i><i></i><i></i></div>
+              <div><span class="k">model</span>.fit(X, y)</div>
+              <div><span class="c"># accuracy ↑</span></div>
+              <div><span class="k">deploy</span>(<span class="s">'web'</span>, <span class="s">'mobile'</span>)</div>
+            </div>
+            <div class="float-card stat-card">
+              <div class="sc-num" id="heroPubCount">0</div>
+              <div class="sc-label" data-i18n="publications">Publikasi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="scroll"><span></span></a>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-strip">
+      <div class="container stats-grid" id="statsGrid"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo reveal">
+          <div class="photo-frame photo-bg"><img id="aboutPhoto" src="assets/img/styles/pro-casual.webp" alt="Rizki Muliono"></div>
+          <div class="photo-tag mono"><i class="fa-solid fa-location-dot"></i> <span data-bind-lang="location"></span></div>
+        </div>
+        <div class="about-text reveal">
+          <p class="section-kicker mono">01 — <span data-i18n="nav_about">Tentang</span></p>
+          <h2 class="section-title" data-i18n="about_title">Tentang Saya</h2>
+          <div class="bio" id="bio"></div>
+          <ul class="info-list" id="infoList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section class="section alt" id="expertise">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker mono">02 — <span data-i18n="nav_expertise">Keahlian</span></p>
+          <h2 class="section-title" data-i18n="expertise_title">Spesialisasi</h2>
+          <p class="section-sub" data-i18n="expertise_sub">Bidang yang saya tekuni dalam pengajaran, riset, dan pengembangan.</p>
+        </div>
+        <div class="expertise-grid" id="expertiseGrid"></div>
+        <div class="skills-wrap reveal">
+          <h3 class="sub-title" data-i18n="skills_title">Teknologi & Metode</h3>
+          <div class="skills-grid" id="skillsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker mono">03 — <span data-i18n="nav_journey">Perjalanan</span></p>
+          <h2 class="section-title" data-i18n="journey_title">Pengalaman & Pendidikan</h2>
+        </div>
+        <div class="journey-grid">
+          <div class="reveal">
+            <h3 class="sub-title"><i class="fa-solid fa-briefcase"></i> <span data-i18n="experience">Pengalaman</span></h3>
+            <ol class="timeline" id="expList"></ol>
+          </div>
+          <div class="reveal" id="eduCol">
+            <h3 class="sub-title"><i class="fa-solid fa-graduation-cap"></i> <span data-i18n="education">Pendidikan</span></h3>
+            <ol class="timeline" id="eduList"></ol>
+            <div id="coursesBlock" hidden>
+              <h3 class="sub-title mt"><i class="fa-solid fa-chalkboard-user"></i> <span data-i18n="teaching">Mata Kuliah yang Diampu</span></h3>
+              <div class="course-list" id="courseList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker mono">04 — <span data-i18n="nav_projects">Portofolio</span></p>
+          <h2 class="section-title" data-i18n="projects_title">Proyek & Karya Terpilih</h2>
+          <p class="section-sub" data-i18n="projects_sub">Dari sistem informasi hingga model kecerdasan buatan — dibangun untuk masalah nyata.</p>
+        </div>
+        <div class="filter-tabs reveal" id="projectTabs">
+          <button class="active" data-filter="all" data-i18n="all">Semua</button>
+          <button data-filter="web">Web</button>
+          <button data-filter="mobile">Mobile</button>
+          <button data-filter="ml">ML / AI</button>
+        </div>
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker mono">05 — <span data-i18n="nav_publications">Publikasi</span></p>
+          <h2 class="section-title" data-i18n="pubs_title">Publikasi Ilmiah</h2>
+          <p class="section-sub"><span data-i18n="pubs_sub">Artikel jurnal dan pengabdian masyarakat.</span> <a id="scholarLink" href="#" target="_blank" rel="noopener" class="link"><i class="fa-brands fa-google-scholar"></i> Google Scholar</a></p>
+        </div>
+        <div class="pub-tools reveal">
+          <div class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input type="search" id="pubSearch" data-i18n-ph="search_ph" placeholder="Cari judul, metode, jurnal..."></div>
+          <select id="pubYear"></select>
+          <select id="pubType">
+            <option value="all" data-i18n="all_types">Semua jenis</option>
+            <option value="journal" data-i18n="type_journal">Jurnal</option>
+            <option value="conference" data-i18n="type_conference">Konferensi</option>
+            <option value="service" data-i18n="type_service">Pengabdian</option>
+            <option value="book" data-i18n="type_book">Buku</option>
+          </select>
+        </div>
+        <div class="pub-chart reveal" id="pubChart"></div>
+        <ol class="pub-list" id="pubList"></ol>
+        <div class="center"><button class="btn btn-ghost" id="pubMore" data-i18n="show_more">Tampilkan lebih banyak</button></div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section class="section alt" id="activities">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker mono">06 — <span data-i18n="activities_kicker">Pengabdian</span></p>
+          <h2 class="section-title" data-i18n="activities_title">Pengabdian kepada Masyarakat</h2>
+        </div>
+        <div class="activity-grid" id="activityGrid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <p class="section-kicker mono">07 — <span data-i18n="nav_contact">Kontak</span></p>
+            <h2 class="section-title" data-i18n="contact_title">Mari berkolaborasi</h2>
+            <p class="section-sub" data-i18n="contact_sub">Terbuka untuk kolaborasi riset, pembicara, pelatihan, dan pengembangan aplikasi.</p>
+          </div>
+          <div class="contact-items" id="contactItems"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> <span data-bind="full_title"></span></p>
+      <p class="muted" data-bind-lang="footer_note"></p>
+      <a href="admin.html" class="admin-link" title="Admin"><i class="fa-solid fa-lock"></i></a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="vendor/jquery.min.js"></script>
+  <script src="vendor/sql-wasm.js"></script>
+  <script src="assets/js/db.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
